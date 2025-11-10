@@ -1,6 +1,6 @@
 {
-    "name" : "yyz",
-    "appid" : "",
+    "name" : "测试1",
+    "appid" : "__UNI__09307FA",
     "description" : "",
     "versionName" : "1.0.0",
     "versionCode" : "100",
@@ -68,5 +68,5 @@
     "uniStatistics" : {
         "enable" : false
     },
-    "vueVersion" : "3"
+    "vueVersion" : "2"
 }
